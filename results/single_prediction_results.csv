@@ -1,0 +1,3 @@
+Image_Name,Actual_Digit,Predicted_Digit,Confidence_Percent,Preprocessing_Time_Seconds,Inference_Time_Seconds,Simulator,Status
+9587c96f-3ab5-4f4e-be19-f2b56558272b.png,,4,49.18,0.114,0.333,Lightning Qubit,UNKNOWN
+Screenshot 2026-11-03 223213.png,,1,21.08,0.052,0.349,Lightning Qubit,UNKNOWN
